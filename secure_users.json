@@ -1,0 +1,38 @@
+{
+    "AD": {
+        "hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+        "bio": "Информация о себе еще не заполнена",
+        "created_at": "2026-04-23 21:37"
+    },
+    "AF": {
+        "hash": "$2b$12$Hzc/fP3GwSQcfAC91heoSeNUrSCmBYPPVWOP85EUrKpTNysZ6UgeO",
+        "role": "user",
+        "email": "aistudy1337@gmail.com",
+        "created": "2026-04-23 21:49:47.508690"
+    },
+    "AFF": {
+        "hash": "$2b$12$ZbtMRciS0K23yqgM2uGnP.Ra1mbr/vaEh28JflQfsISInhHwbxXfi",
+        "role": "user",
+        "email": "aistudy1337@gmail.com",
+        "created": "2026-04-23 21:54:49.870253",
+        "last_login": null
+    },
+    "ААА": {
+        "hash": "$2b$12$wErcQplB/C0vBiKRrmLm6ubFwixWghrTD7I.leid1xzJE52lRM34q",
+        "role": "user",
+        "created": "2026-04-23 21:57:45.791859",
+        "last_login": null
+    },
+    "AAA": {
+        "hash": "$2b$12$66gEc5uynnA3Knejli0sy./S6Wv5R13xcZFanr2bdngltk490KA7.",
+        "role": "user",
+        "created": "2026-04-23 21:58:53.365389",
+        "last_login": "2026-04-23 21:58:57.127876"
+    },
+    "TEST": {
+        "hash": "$2b$12$gQvNWd4pNwlAX41hHIZ0wujDxn7xWJ3FhjEA/72Xk3O5V7XEAe/O2",
+        "role": "user",
+        "created": "2026-04-23 22:01:52.472884",
+        "last_login": "2026-04-23 22:02:40.802694"
+    }
+}
